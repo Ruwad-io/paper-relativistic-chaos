@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/relativistic-chaos. This repository is kept as a read-only archive.
+
 # Certified chaos in a Hořava–Lifshitz Mixmaster universe and around a magnetised black hole
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
